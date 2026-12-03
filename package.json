@@ -179,7 +179,7 @@
   "engines": {
     "vscode": "^1.90.0"
   },
-  "icon": "icon.webp",
+  "icon": "icon.png",
   "extensionKind": [
     "workspace"
   ]
